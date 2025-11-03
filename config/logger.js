@@ -16,7 +16,7 @@ module.exports = {
           const ctx = strapi.requestContext.get();
           const ip = ctx?.request?.ip || "N/A";
 
-          return `${info.timestamp} [${info.level}] ${ip} - ${info.message}`;
+          return `[${info.level}] ${ip} - ${info.message}`;
         })
       ),
     }),
